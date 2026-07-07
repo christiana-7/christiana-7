@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hi there 👋 Christiana here! 
+### About me
 <!--
 **christiana-7/christiana-7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- I have experience in software languages such as Python, R, and SQL.
+- I'm currently learning about GitHub and exploring how it works.
